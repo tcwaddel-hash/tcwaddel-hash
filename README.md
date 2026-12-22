@@ -16,9 +16,11 @@ I combine analytical modeling with operational leadership to align staffing with
 
 ## Featured project
 
-### [Workforce Capacity Planning](https://github.com/tcwaddel-hash/Workforce-capacity-planning)
+### [End-to-End Contact Center Capacity Planning & Staffing Model (Excel)](https://github.com/tcwaddel-hash/Workforce-capacity-planning)
 
-A portfolio focused on practical workforce planning solutions, including headcount requirements, demand forecasts, staffing scenarios and operational reporting.
+An integrated Excel workforce planning model connecting monthly workload and headcount requirements to half-hourly Erlang C staffing requirements. A five-day schedule test evaluates whether planned headcount is deployed in the right intervals to meet an 80/20 service-level target (80% of calls answered within 20 seconds).
+
+**Key components:** Monthly workload model · 30-minute interval staffing model · Erlang C calculations · Five-day schedule validation · Service-level analysis.
 
 ## Tools & platforms
 
