@@ -1,16 +1,33 @@
-## Hi there 👋
+![Timothy Waddell — Workforce Strategy, Capacity Planning and Operational Analytics](banner.png)
 
-<!--
-**tcwaddel-hash/tcwaddel-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About me
 
-Here are some ideas to get you started:
+I am a workforce planning and analytics professional specializing in demand forecasting, capacity planning, labor optimization and operational performance across multi-site contact centers and global BPO environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I combine analytical modeling with operational leadership to align staffing with customer demand, improve service levels and support informed business decisions.
+
+## Areas of expertise
+
+- Workforce strategy, demand forecasting and capacity planning
+- Labor modeling, staffing optimization and scenario analysis
+- Global BPO governance and multi-site operations
+- Workforce management systems, implementation and process improvement
+- Performance analytics, reporting automation and executive dashboards
+
+## Featured project
+
+### [Workforce Capacity Planning](https://github.com/tcwaddel-hash/Workforce-capacity-planning)
+
+A portfolio focused on practical workforce planning solutions, including headcount requirements, demand forecasts, staffing scenarios and operational reporting.
+
+## Tools & platforms
+
+| Analytics & modeling | Workforce & contact center systems |
+| --- | --- |
+| Advanced Excel, Power Query, VBA | NICE CXone, NICE IEX, Verint WFM |
+| Power BI, Tableau, Domo | Aspect WFM, Calabrio |
+| Erlang C, capacity modeling | Avaya CMS, Cisco UCCE |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/timothy-waddell-683851236/)
