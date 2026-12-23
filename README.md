@@ -22,7 +22,7 @@ An integrated Excel workforce planning model connecting monthly workload and hea
 
 **Key components:** Monthly workload model · 30-minute interval staffing model · Erlang C calculations · Five-day schedule validation · Service-level analysis.
 
-**[⬇ Download Excel Workforce Planning Model (.xlsx)](https://raw.githubusercontent.com/tcwaddel-hash/Workforce-capacity-planning/main/Capacity%20Plan%2C%20workload%2C%20Erlang%2C%20Scheduling.xlsx)**
+**[Open Excel Workforce Planning Model (.xlsx) — OneDrive](https://1drv.ms/x/c/784c99fb92abe975/IQCPvZ3mFcSnSYHebiRn0dlSARhaFKyvR9ARViDkmOfxnFw?e=7sFv7P)**
 
 ## Tools & platforms
 
